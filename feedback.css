@@ -12,9 +12,19 @@
     height: 60px;}
 
 
-.menu{
-    margin-left: -400px;
-}
+.menu {
+    display: flex;
+    margin-right: 140px;
+    gap: 30px;}
+
+
+
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;}
 
 .logo {
     display: flex;
