@@ -12,7 +12,9 @@
     height: 60px;}
 
 
-
+.menu{
+    margin-left: 40px;
+}
 
 .logo {
     display: flex;
