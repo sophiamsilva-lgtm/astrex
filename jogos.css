@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;}
+
+
+    body {
+    background-color: #02040a;
+    color: #ffffff;
+    overflow-x: hidden;}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 15px 5%;
+    width: 100%;
+    height: 60px;}
+
+
+
+
+.logo {
+    display: flex;
+    align-items: center;}
+
+
+
+
+img {
+    height: 65px;}
+
+
+
+
+.menu {
+    display: flex;
+    margin-right: 155px;
+    gap: 30px;}
+
+
+
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 400;}
+
+
+
+
+.iconesdiv {
+    display: flex;
+    align-items: center;}
+
+
+
+
+.material-symbols-outlined {
+    color: #FFFFFF;
+    font-size: 26px;
+    cursor: pointer;
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 48;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+header {
+    width: 100%;
+    height: 480px;
+    background-image: linear-gradient(to bottom, rgba(0,0,0,0.2), #03060c), url('img/banner1.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;}
+
+
+.mainfrase h1 {
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.25;
+    color: #f8fafc;}
+
+
+.mainfrase h1 span {
+    color: #5ca9e6;
+    font-weight: 500;}
+
+
+
+
+
+
+
+
+
+main {
+    padding: 20px;
+    display: flex;
+    justify-content: center;}
+
+
+.catalogo-container {
+    width: 100%;
+    
+    background-color: #060b14;
+    border: 1px solid #1a2942;
+    border-radius: 16px;
+    padding: 28px 32px 36px;}
+
+
+.barra-pesquisa {
+    max-width: 560px;
+    margin: 0 auto 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #09101d;
+    border: 1px solid #2b3f5e;
+    border-radius: 999px;
+    padding: 8px 18px;}
+
+
+.barra-pesquisa input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    width: 100%;
+    font-size: 14px;}
+
+    
+.barra-pesquisa input::placeholder {
+    color: #526480;}
+
+    
+.pesquisa-icones {
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #7c93b5;}
+
+
+.pesquisa-icones span {
+    cursor: pointer;}
+    
+
+
+
+
+
+
+
+
+
+
+
+.fila-jogos {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 20px;}
+
+
+.divisor {
+    border: none;
+    border-top: 1px solid #16243b;
+    margin: 26px 0;}
+
+
+.card-jogo {
+    background-color: #080f1c;
+    border: 1px solid #1c2e4a;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;}
+
+
+.card-jogo:hover {
+    transform: translateY(-5px);
+    border-color: #5ca9e6;
+    box-shadow: 0 8px 20px rgba(92, 169, 230, 0.15);}
+
+
+.card-jogo img {
+    
+    
+ 
+    border-radius: 4px;
+    margin-bottom: 10px;
+    background-color: #111c30;
+height: 200px;
+
+    object-fit: cover;}
+
+
+.info-jogo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #cbd5e1;
+    margin-bottom: 4px;
+    gap: 6px;}
+
+
+.info-jogo .titulo {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;}
+
+
+.info-jogo .nota {
+    color: #94a3b8;
+    font-weight: 500;}
+
+
+.estrelas {
+    color: #8ab4f8;
+    font-size: 14px;
+    letter-spacing: 2px;}
+
+
+.estrelas .meia {
+    opacity: 0.65;}
+
+
+.estrelas .vazia {
+    color: #475569;}
+
+
+.card-ver-mais {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;}
+
+
+.btn-mais {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background-color: #0c1626;
+    border: 1px solid #1e3252;
+    color: #8ab4f8;
+    font-size: 32px;
+    font-weight: 300;
+    cursor: pointer;
+    transition: all 0.25s;}
+
+
+.btn-mais:hover {
+    background-color: #152642;
+    border-color: #5ca9e6;
+    transform: scale(1.06);}
+
+
+.card-ver-mais span {
+    font-size: 15px;
+    color: #cbd5e1;}
+
+
+
+
+
+body {
+    padding: 0 ;
+    margin: 0 ;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+footer {
+    background-color: #000000;
+    padding: 24px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    color: #94a3b8;
+    border-top: 1px solid #0f172a;
+    width: 100%;
+    margin-top: auto;
+}
+
+
+.footer-logo img {
+    height: 75px !important;
+    width: auto;
+}
+
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+}
+
+
+.footer-links a {
+    color: #94a3b8 !important;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px !important;
+    font-weight: 400;
+}
+
+
+.footer-links a:hover {
+    color: #ffffff !important;
+}
+
+
+
+
+
