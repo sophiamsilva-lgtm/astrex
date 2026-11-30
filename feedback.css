@@ -1,6 +1,7 @@
 * { margin: 0; 
     padding: 0; 
-    box-sizing: border-box; } 
+    box-sizing: border-box; 
+  font-family: 'Poppins', sans-serif;} 
 
     nav {
     display: flex;
@@ -64,7 +65,7 @@ img {
 
 body { background-image: url(img/plano\ de\ fundo\ astrex.webp);
        color: #eaf7ff; 
-       font-family: Poppins, sans-serif; 
+       
        padding: 20px; }
 
 
